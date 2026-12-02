@@ -53,7 +53,7 @@ Descarcă `index.html` și deschide-l în browser; funcționează fără interne
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Mărimea cataloagelor în serie (2.0.1)
 
@@ -143,4 +143,4 @@ Audit: 2026-10-10; rundă 2: 2026-10-11 — eliminat din citare câmpul „DOI�
 
 ## Rezumat
 
-O hartă 1D a universului observabil într-un singur fișier: 112 galaxii pe o singură axă radială, comutabilă între timp de privire înapoi, distanță comobilă, deplasare spre roșu și factor de scală, cu histogramă logaritmică a densității, căutare, tur ghidat, test de 10 întrebări, interfață în 8 limbi și permalinkuri partajabile. Preferințele se păstrează în localStorage; nu s-au găsit cereri externe în cod. Licență MIT.
+O hartă 1D a universului observabil într-un singur fișier: 112 galaxii pe o singură axă radială, comutabilă între timp de privire înapoi, distanță comobilă, deplasare spre roșu și factor de scală, cu histogramă logaritmică a densității, căutare, tur ghidat, test de 10 întrebări, interfață în 8 limbi și permalinkuri partajabile. Preferințele se păstrează în localStorage; nu s-au găsit cereri externe în cod. Licență Apache-2.0.

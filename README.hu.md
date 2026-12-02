@@ -52,7 +52,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg böngészőben; internet nélk�
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt
+Apache-2.0 — lásd a LICENSE fájlt
 
 ## A katalógusok mérete a sorozatban (2.0.1)
 

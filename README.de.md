@@ -52,7 +52,7 @@ Lade `index.html` herunter und öffne sie in einem Browser; sie funktioniert ohn
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Katalog-Größen in der Serie (2.0.1)
 

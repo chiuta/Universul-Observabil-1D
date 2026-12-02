@@ -52,7 +52,7 @@ Descarga `index.html` y ábrelo en un navegador; funciona sin internet.
 
 ## Licencia
 
-MIT — véase el archivo LICENSE
+Apache-2.0 — véase el archivo LICENSE
 
 ## Tamaño de los catálogos en la serie (2.0.1)
 
@@ -141,4 +141,4 @@ Auditoría: 2026-10-10; ronda 2: 2026-10-11 — eliminado de la cita el campo «
 
 ## Resumen
 
-Un mapa 1D del universo observable en un solo archivo: 112 galaxias sobre un único eje radial, conmutable entre tiempo de retrospección, distancia comóvil, corrimiento al rojo y factor de escala, con histograma logarítmico de densidad, búsqueda, recorrido guiado, cuestionario de 10 preguntas, interfaz en 8 idiomas y permalinks compartibles. Las preferencias se guardan en localStorage; no se encontraron solicitudes externas en el código. Licencia MIT.
+Un mapa 1D del universo observable en un solo archivo: 112 galaxias sobre un único eje radial, conmutable entre tiempo de retrospección, distancia comóvil, corrimiento al rojo y factor de escala, con histograma logarítmico de densidad, búsqueda, recorrido guiado, cuestionario de 10 preguntas, interfaz en 8 idiomas y permalinks compartibles. Las preferencias se guardan en localStorage; no se encontraron solicitudes externas en el código. Licencia Apache-2.0.
