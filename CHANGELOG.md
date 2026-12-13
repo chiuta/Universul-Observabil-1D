@@ -2,6 +2,11 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## Neversionat — 2026-12-13
+
+- Tabel de date: buton „📋 Copiază” (rândurile vizibile, filtrate și sortate, ca TSV; formulele sunt neutralizate), în 8 limbi
+- Teste: tests/table-copy.test.mjs
+
 ## 2.2.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
