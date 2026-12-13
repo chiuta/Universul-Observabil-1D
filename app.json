@@ -4,7 +4,7 @@
   "name": "Observable Universe · 1D · v2.2.5 · The Cosmic Ray™",
   "version": "2.2.5",
   "updated": "2026-12-13",
-  "description": "1D map of the observable universe — 112 galaxies projected on a single radial axis. Switch between lookback time, comoving distance, redshift, and scale factor. Logarithmic histogram of cosmic density. Quiz, guided tour, accessibility (prefers-reduced-motion, daltonism, keyboard nav), available in 8 languages, persistent preferences. v1.0 — The Cosmic Ray™ companion to the 2D and 3D versions.",
+  "description": "1D map of the observable universe: 112 galaxies on a single radial axis, with lookback time, comoving distance, redshift and scale factor views.",
   "egress": [],
   "permissions": [
     "clipboard",
@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 1070673,
-  "sha256": "1c2d798e365c90a60de6968324f223ef5960c4c7231027b702a7e3e4908d06c2",
+  "sizeBytes": 1071597,
+  "sha256": "811dff483c28614417b726fff9ae47df433342dc48dc1cb2f41d979c492c114a",
   "csp": {
     "present": true,
     "directives": {
@@ -70,7 +70,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
