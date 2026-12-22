@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 1102762,
-  "sha256": "2ff0e47a86fa210191d65ff11e4aba7f6b8db02aafd861bbe9ad6ed412a02298",
+  "sizeBytes": 1105200,
+  "sha256": "34a55f4b3ce39d51c4ccf7ce425e7fe6976d50c05308fa01a0a06b00101eb5fa",
   "csp": {
     "present": true,
     "directives": {
@@ -27,7 +27,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' sha256×7",
+      "script-src": "'self' sha256×8",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
