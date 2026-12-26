@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "slug": "universul-observabil-1d",
-  "name": "Observable Universe · 1D · v2.2.5 · The Cosmic Ray™",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "name": "Observable Universe · 1D · v2.3.0 · The Cosmic Ray™",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "1D map of the observable universe: 112 galaxies on a single radial axis, with lookback time, comoving distance, redshift and scale factor views.",
   "egress": [],
   "permissions": [
@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 1111515,
-  "sha256": "cb56b1c878ffcff2429bc88f9bd30bfb2e1aba29096e70209a6d524c9732c933",
+  "sizeBytes": 1112194,
+  "sha256": "f04d2f55b7fbbc0e65c93669ce868d8b434a76ae22e3986b734641e5dd056e88",
   "csp": {
     "present": true,
     "directives": {
