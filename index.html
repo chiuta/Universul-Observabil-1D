@@ -7239,7 +7239,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 }
 </style>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-2PqRhGu6uFT0bS5z+3gLq0AjmfrzESBJaFBeRHudC3g=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-rt0kCQO+zUfcx1YsCZKfNeJmBadsmp99WoeFtnuxEDE=' 'sha256-WWhFPZkJZWiY4C1AaSqu/hWp0kDc3h7ov5kH5i7Qjqc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; connect-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-2PqRhGu6uFT0bS5z+3gLq0AjmfrzESBJaFBeRHudC3g=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-M+ABhdn9Mn4HE8kihwIf58L9xFFEzaoo/zPIFOkjdq0=' 'sha256-WWhFPZkJZWiY4C1AaSqu/hWp0kDc3h7ov5kH5i7Qjqc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; connect-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#01040c">
 <meta name="application-version" content="2.3.1">
@@ -7818,10 +7818,11 @@ function lookbackTimeFriedmann(z, H0) {
   const H_time_Myr = COSMO.HUBBLE_TIME_MYR_FACTOR / _H0;
   const N = 500;
   let integral = 0;
+  const U = Math.log1p(z); // integrare în u = ln(1+z), precisă și la z mare
   for (let i = 0; i < N; i++) {
-    const zi = z * (i + 0.5) / N;
+    const zi = Math.expm1(U * (i + 0.5) / N);
     const E = Math.sqrt(Om * Math.pow(1 + zi, 3) + OL);
-    integral += (z / N) / ((1 + zi) * E);
+    integral += (U / N) / E;
   }
   return integral * H_time_Myr;
 }
@@ -7841,10 +7842,11 @@ function comovingDistance(z, H0) {
   const D_H_Mly = COSMO.C_KMS / _H0 * 3.262; // Hubble distance in Mly: D_H = c/H0 in Mpc, × 3.262 → Mly
   const N = 500;
   let integral = 0;
+  const U = Math.log1p(z); // integrare în u = ln(1+z), precisă și la z mare
   for (let i = 0; i < N; i++) {
-    const zi = z * (i + 0.5) / N;
+    const zi = Math.expm1(U * (i + 0.5) / N);
     const E = Math.sqrt(Om * Math.pow(1 + zi, 3) + OL);
-    integral += (z / N) / E;
+    integral += (1 + zi) * (U / N) / E;
   }
   return integral * D_H_Mly;
 }
@@ -7876,8 +7878,7 @@ function universeAge(H0) {
   H0 = H0 || userH0;
   const k = H0.toFixed(2);
   if (_ageCache[k] !== undefined) return _ageCache[k];
-  if (Math.abs(H0 - COSMO.H0_PLANCK) < 0.01) _ageCache[k] = T_BB_MYR;
-  else _ageCache[k] = _universeAgeIntegrate(H0);
+  _ageCache[k] = _universeAgeIntegrate(H0);
   return _ageCache[k];
 }
 function invalidateCosmoCache() {
